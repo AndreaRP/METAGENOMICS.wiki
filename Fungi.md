@@ -2,8 +2,15 @@
 
 Create a directory named FUNGI_GENOME_REFERENCES/ and go inside it.
 
+## [ITS] (ftp://ftp.ncbi.nlm.nih.gov/genomes/TARGET/ITS_rRNA/Fungi/)
 
-### [Whole Genome] (ftp://ftp.ensemblgenomes.org/pub/fungi/release-31/fasta/)
+  1. Create a directory FUNGI_GENOME_REFERENCES/ITS/ and go inside it.
+
+  2. Download the multifasta file.
+  
+     `curl 'ftp://ftp.ncbi.nlm.nih.gov/genomes/TARGET/ITS_rRNA/Fungi/Fungi_all.fna' > `
+
+## [Whole Genome] (ftp://ftp.ensemblgenomes.org/pub/fungi/release-31/fasta/)
 
   1. Create a directory FUNGI_GENOME_REFERENCES/WG/ and go inside it.
 
