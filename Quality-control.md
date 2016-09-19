@@ -1,9 +1,17 @@
 
-The first step in every analysis is checking the quality of the reads. To do so you must run [preprocessing.sh] (METAGENOMICS/preprocessing.sh).
+The first step in every analysis is checking the quality of the reads..
 
 ## Usage
 
+##### Single sample: [preprocessing.sh] (METAGENOMICS/preprocessing.sh)
+
 `bash preprocessing.sh -s [SAMPLE_NAME]`
+
+##### Multiple samples: [wrapper_preprocessing.sh] (METAGENOMICS/wrapper_preprocessing)
+
+`bash wrapper_preprocessing.sh`
+
+Note: To run [wrapper_preprocessing.sh] (METAGENOMICS/wrapper_preprocessing) you must have generated the sample name list with [[Sample Name list generator]]
 
 ## In a nutshell...
   - 1. Creates necessary directories. 
