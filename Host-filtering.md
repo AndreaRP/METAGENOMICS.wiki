@@ -1,8 +1,16 @@
-The script you will be using to remove the host is [host_removal.sh] (METAGENOMICS/host_removal.sh)
+The script you will be using to remove the host is 
 
 ## Usage:
 
+##### Single sample: [host_removal.sh] (METAGENOMICS/host_removal.sh)
+
    `bash host_removal.sh [HOST_GENOME_REFERENCE] [SAMPLE_TRIMMED_DIR]`
+
+##### Multiple samples: [wrapper_host_removal.sh] (METAGENOMICS/wrapper_host_removal.sh)
+
+   `bash wrapper_host_removal.sh`
+
+Note: To run [wrapper_host_removal.sh] (METAGENOMICS/wrapper_host_removal.sh) you must have generated the sample name list with [[Sample Name list generator]]
 
 ## In a nutshell...
   - 1. Creates necessary directories. 
