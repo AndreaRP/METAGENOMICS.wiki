@@ -12,7 +12,7 @@ Given raw read files with the following name structure:
  - sampleName\_\*R1\*.fastq.gz 
  - sampleName\_\*R2\*.fastq.gz 
 
-The sample name will be the word before the first '\_' in the R1 reads file.
+The sample name will be the word before the first underscore ('\_') in the read file name.
 
 ## I/O
 
