@@ -17,4 +17,6 @@ Great! So you have made sure you have everything you need to make this run. Let'
      Note this step can be done immediately after the third step [[Mapping]].
 7. [[Generating Results|Results]]
 
+## But I want to analyze several samples at once
 
+If you want to analyze several samples you must simply run the [[Sample Name list generator]] and then proceed as explained above, using the wrapper scripts explained in each section.
