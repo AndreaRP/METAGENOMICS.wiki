@@ -8,7 +8,7 @@ Create a directory named FUNGI_GENOME_REFERENCES/ and go inside it.
 
   2. Download the multifasta file.
   
-     `curl 'ftp://ftp.ncbi.nlm.nih.gov/genomes/TARGET/ITS_rRNA/Fungi/Fungi_all.fna' > `
+     `curl 'ftp://ftp.ncbi.nlm.nih.gov/genomes/TARGET/ITS_rRNA/Fungi/Fungi.all.fna.tgz' > fungi_all.fna.tgz`
 
 ## [Whole Genome] (ftp://ftp.ensemblgenomes.org/pub/fungi/release-31/fasta/)
 
