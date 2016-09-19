@@ -1,3 +1,5 @@
+The script you will be using to remove the host is [host_removal.sh] (METAGENOMICS/host_removal.sh)
+
 ## Usage:
 
    `bash host_removal.sh [HOST_GENOME_REFERENCE] [SAMPLE_TRIMMED_DIR]`
