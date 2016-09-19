@@ -25,7 +25,7 @@ Create a directory named INVERTEBRATE_GENOME_REFERENCES/ and go inside it.
 
   5. Create the multifasta file with the genomic data.
 
-     `find Invertebrate/ ! -name '*from_genomic.fna.gz' -name '*_genomic.fna.gz' -exec zcat {} \; > WG/invertebrate_wg_all.fna`
+     `find REFERENCES/PROTOZOO_GENOME_REFERENCE/WG/all_genomes ! -name '*from_genomic.fna.gz' -name '*_genomic.fna.gz' -exec zcat {} \; > WG/invertebrate_wg_all.fna`
 
 
   6. Get length of each sequence
