@@ -8,8 +8,6 @@ Once those previous steps are taken, you can start analyzing your samples. Take 
 ## All set? 
 Great! So you have made sure you have everything you need to make this run. Let's run it!. The gist of the analysis is as follows:
 
-1. Quality analysis of the raw sample reads. [[preprocessing.sh]]
-2. Read trimming (quality control).
-3. Quality analysis of the trimmed reads.
+1. [[Quality control]]
 
 
