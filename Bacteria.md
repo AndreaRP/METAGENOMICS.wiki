@@ -55,7 +55,7 @@ Create a directory named BACTERIA_GENOME_REFERENCES/ and go inside it.
 
   8. Create Bowtie2 genome index
 
-    `bowtie2-build REFERENCES/BACTERIA_GENOME_REFERENCE/WG/bacteria_genome_all.fna REFERENCES/BACTERIA_GENOME_REFERENCE/WG/bwt2/bacteria_all`
+    `bowtie2-build REFERENCES/BACTERIA_GENOME_REFERENCE/WG/bacteria_genome_all.fna REFERENCES/BACTERIA_GENOME_REFERENCE/WG/bwt2/WG`
 
   9. Create BLAST files
 
