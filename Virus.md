@@ -17,7 +17,7 @@ Create a directory named VIRUS_GENOME_REFERENCES/ and go inside it.
 
   4. Download the fasta sequences. 
 
-     `cat ftpdirpaths_complete_latest.txt | while read line; do dir=`echo $line | cut -d " " -f 1 `;mkdir -p $dir;url=`echo $line | cut -d " " -f 2`;echo "wget -P $dir $url/*" ; done >> wget_all_virus_complete_latest.sh` (create download script)
+     `cat ftpdirpaths_complete_latest.txt | while read line; do dir='echo $line | cut -d " " -f 1 ';mkdir -p $dir;url='echo $line | cut -d " " -f 2';echo "wget -P $dir $url/*" ; done >> wget_all_virus_complete_latest.sh` (create download script)
 
       `bash wget_all_virus_complete_latest.sh` (execute download script)
 
