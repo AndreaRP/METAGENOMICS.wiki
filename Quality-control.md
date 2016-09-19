@@ -7,7 +7,7 @@ The first step in every analysis is checking the quality of the reads..
 
 `bash preprocessing.sh -s [SAMPLE_NAME]`
 
-##### Multiple samples: [wrapper_preprocessing.sh] (METAGENOMICS/wrapper_preprocessing)
+##### Multiple samples: [wrapper_preprocessing.sh] ( METAGENOMICS/wrapper_preprocessing.sh )
 
 `bash wrapper_preprocessing.sh`
 
