@@ -3,7 +3,7 @@ The first step in every analysis is checking the quality of the reads..
 
 ## Usage
 
-##### Single sample: [preprocessing.sh] (METAGENOMICS/preprocessing.sh)
+##### Single sample: [preprocessing.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/preprocessing.sh)
 
 `bash preprocessing.sh -s [SAMPLE_NAME]`
 
