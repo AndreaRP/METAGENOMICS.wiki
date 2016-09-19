@@ -1,2 +1,11 @@
-- [Bacteria] (w:References)
-- ** w:References|References
+- [[Home]]
+- [[Dependencies]]
+- [[References]]
+ - [[Bacteria]]
+ - [[Virus]]
+ - [[Fungi]]
+ - [[Parasite]]
+- [[Single sample analysis]]
+- [[Multiple sample analysis]]
+- [[Directory Structure]]
+ 
