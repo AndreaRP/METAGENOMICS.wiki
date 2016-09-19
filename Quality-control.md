@@ -1,0 +1,1 @@
+The first step in every analysis is checking the quality of the reads. 
