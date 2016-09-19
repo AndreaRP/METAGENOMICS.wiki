@@ -22,7 +22,7 @@ Create a directory named VIRUS_GENOME_REFERENCES/ and go inside it.
       `bash wget_all_virus_complete_latest.sh` (execute download script)
 
 
-     WARNING! The step will create a folder per genome and download several files into it, including nucleotide and protein sequences. Before executing this command please make sure you have sufficient storage space. We advise you create a new directory and execute this command from inside it, that will keep your working space well organized. In this example we have created the folder _all_genomes_ for the download.
+     WARNING! This step will create a folder per genome and download several files into it, including nucleotide and protein sequences. Before executing this command please make sure you have sufficient storage space. We advise you create a new directory and execute this command from inside it, that will keep your working space well organized. In this example we have created the folder _all_genomes_ for the download.
 
   5. Create the multifasta file with the genomic data.
 
