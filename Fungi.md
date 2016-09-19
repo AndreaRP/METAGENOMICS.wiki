@@ -30,9 +30,9 @@ Create a directory named FUNGI_GENOME_REFERENCES/ and go inside it.
 
   4. Create Bowtie2 genome index
 
-    `bowtie2-build REFERENCES/VIRUS_GENOME_REFERENCE/WG/virus_genome_all.fna REFERENCES/VIRUS_GENOME_REFERENCE/WG/bwt2/virus_all`
+    `bowtie2-build REFERENCES/FUNGI_GENOME_REFERENCE/WG/fungi_all.fna REFERENCES/FUNGI_GENOME_REFERENCE/WG/bwt2/fungi_all`
 
   5. Create BLAST files
     - BLASTn
 
-    `makeblastdb -in REFERENCES/VIRUS_GENOME_REFERENCE/WG/virus_genome_all.fna -parse_seqids -dbtype nucl -out /REFERENCES/VIRUS_GENOME_REFERENCE/BLAST/blastn/VIRUS_blastn`
+    `makeblastdb -in REFERENCES/FUNGI_GENOME_REFERENCE/WG/fungi_all.fna -parse_seqids -dbtype nucl -out /REFERENCES/VIRUS_GENOME_REFERENCE/BLAST/blastn/FUNGI_blastn`
