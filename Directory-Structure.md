@@ -1,3 +1,22 @@
+ - ANALYSIS
+   - 00-reads
+     - _sampleName1_*_R1_*.fastq.gz
+     - _sampleName1_*_R2_*.fastq.gz
+     - _sampleNameN_*_R1_*.fastq.gz
+     - _sampleNameN_*_R2_*.fastq.gz
+   - 01-fastqc
+      - sampleName1
+        - _sampleName1_preProQC.log_
+        - _sampleName1_*_R1_*.fastqc.html 
+        - _sampleName1_*_R2_*.fastqc.html 
+        - _sampleName1_*_R1_*.fastqc.zip 
+        - _sampleName1_*_R2_*.fastqc.zip
+      - sampleNameN
+        - _sampleNameN_preProQC.log
+        - _sampleNameN_*_R1_*.fastqc.html
+        - _sampleNameN_*_R2_*.fastqc.html
+        - _sampleNameN_*_R1_*.fastqc.zip
+        - _sampleNameN_*_R2_*.fastqc.zip_
 - REFERENCES
  - HUMAN_GENOME_REFERENCE
    - WG
