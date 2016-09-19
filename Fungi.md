@@ -27,7 +27,7 @@ Create a directory named FUNGI_GENOME_REFERENCES/ and go inside it.
      `wget -P REFERENCES/FUNGI_GENOME_REFERENCE/ -r -np -A "*dna.toplevel.fa.gz" ftp://ftp.ensemblgenomes.org/pub/fungi/release-31/fasta/`
 
 
-     WARNING! This step will create a folder per genome and download several files into it, including nucleotide and protein sequences. Before executing this command please make sure you have sufficient storage space. We advise you create a new directory and execute this command from inside it, that will keep your working space well organized. In this example we have created the folder _all_genomes_ for the download.
+     WARNING! This step will create a folder per genome and download several files into it. Before executing this command please make sure you have sufficient storage space. We advise you create a new directory and execute this command from inside it, that will keep your working space well organized. In this example we have created the folder _all_genomes_ for the download.
 
      If you were to peep at the fasta files we have downloaded you would see that the heading of the sequence is not useful to us, as it only contains the numeric ID given by [Ensembl] (http://fungi.ensembl.org/index.html). Fortunately, the directories are named after each species, so we can use the following  code to include the species name into the corresponding sequence of the multifasta:
 
