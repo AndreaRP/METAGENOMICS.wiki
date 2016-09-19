@@ -39,3 +39,12 @@ Create a directory named VIRUS_GENOME_REFERENCES/ and go inside it.
   8. Create Bowtie2 genome index
 
     `bowtie2-build REFERENCES/VIRUS_GENOME_REFERENCE/WG/virus_genome_all.fna REFERENCES/VIRUS_GENOME_REFERENCE/WG/bwt2/virus_all`
+
+  9. Create BLAST files
+    - BLASTn
+
+    `makeblastdb -in REFERENCES/VIRUS_GENOME_REFERENCE/WG/virus_genome_all.fna -parse_seqids -dbtype nucl -out /REFERENCES/VIRUS_GENOME_REFERENCE/BLAST/blastn/VIRUS_blastn`
+
+    - BLASTx
+
+    `makeblastdb -in /REFERENCES/VIRUS_GENOME_REFERENCE/WG/virus_protein_all.faa -parse_seqids -dbtype prot -out VIRUS_blastx`
