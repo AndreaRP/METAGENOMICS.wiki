@@ -10,6 +10,14 @@ Create a directory named FUNGI_GENOME_REFERENCES/ and go inside it.
   
      `curl 'ftp://ftp.ncbi.nlm.nih.gov/genomes/TARGET/ITS_rRNA/Fungi/Fungi.all.fna.tgz' > fungi_all.fna.tgz`
 
+  3. Decompress.
+
+     `tar xvzf fungi_all.fna.tgz`
+
+  4. Create bowtie index files.
+
+     `bowtieIndex bowtie2-build /REFERENCES/FUNGI_GENOME_REFERENCE/ITS/fungi_all.fna REFERENCES/FUNGI_GENOME_REFERENCE/WG/bwt2/ITS_all`
+
 ## [Whole Genome] (ftp://ftp.ensemblgenomes.org/pub/fungi/release-31/fasta/)
 
   1. Create a directory FUNGI_GENOME_REFERENCES/WG/ and go inside it.
