@@ -9,7 +9,7 @@ Create a directory named VIRUS_GENOME_REFERENCES/ and go inside it.
 
   2. Download the assembly summary file, with a list of all the virus sequences included.
 
-     `curl 'curl 'ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/viral/assembly_summary.txt' > assembly_summary_virus.txt`
+     `curl 'ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/viral/assembly_summary.txt' > assembly_summary_virus.txt`
 
   3. Get a list of complete and latest sequences.
 
