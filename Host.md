@@ -1,1 +1,1 @@
-a
+http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/analysisSet/
