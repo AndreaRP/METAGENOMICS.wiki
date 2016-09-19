@@ -17,7 +17,7 @@ Create a directory named BACTERIA_GENOME_REFERENCES/ and go inside it.
 
   4. Create bowtie index files.
 
-     `bowtie2-build REFERENCES/BACTERIA_GENOME_REFERENCE/16S/bact_16S.fasta REFERENCES/BACTERIA_GENOME_REFERENCE/16S/bwt2/bacteria_16S`
+     `bowtie2-build REFERENCES/BACTERIA_GENOME_REFERENCE/16S/bact_16S.fasta REFERENCES/BACTERIA_GENOME_REFERENCE/16S/bwt2/16S`
 
 
 ## [Whole Genome] (ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/)
