@@ -34,7 +34,9 @@ Create a directory named BACTERIA_GENOME_REFERENCES/ and go inside it.
 
   4. Download the fasta sequences. 
 
-     `cat ftpdirpaths_complete_latest.txt | while read line; do dir='echo $line | cut -d " " -f 1 ';mkdir -p $dir;url='echo $line | cut -d " " -f 2';echo "wget -P $dir $url/*" ; done >> wget_all_bacteria_complete_latest.sh`
+     `cat ftpdirpaths_complete_latest.txt | while read line; do dir='echo $line | cut -d " " -f 1 ';mkdir -p $dir;url='echo $line | cut -d " " -f 2';echo "wget -P $dir $url/*" ; done >> wget_all_bacteria_complete_latest.sh` (creates download script)
+
+      `bash wget_all_bacteria_complete_latest.sh` (executes download script)
 
 
      WARNING! The step will create a folder per genome and download several files into it, including nucleotide and protein sequences. Before executing this command please make sure you have sufficient storage space. We advise you create a new directory and execute this command from inside it, that will keep your working space well organized. In this example we have created the folder _all_genomes_ for the download.
