@@ -9,6 +9,7 @@
  - [[Protozoa|References: Protozoa]]
 - [[Usage]]
   - [[Quality control]]
+  - [[Host filtering]]
   - [[Bacteria|Usage: Bacteria]]
   - [[Virus|Usage: Virus]]
   - [[Fungi|Usage: Fungi]]
