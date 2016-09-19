@@ -11,7 +11,7 @@ The first step in every analysis is checking the quality of the reads..
 
 `bash wrapper_preprocessing.sh`
 
-Note: To run [wrapper_preprocessing.sh] (METAGENOMICS/wrapper_preprocessing) you must have generated the sample name list with [[Sample Name list generator]]
+Note: To run [wrapper_preprocessing.sh] (METAGENOMICS/wrapper_preprocessing.sh) you must have generated the sample name list with [[Sample Name list generator]]
 
 ## In a nutshell...
   - 1. Creates necessary directories. 
