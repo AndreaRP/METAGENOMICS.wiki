@@ -24,80 +24,30 @@
          - _genome_length.txt_
          - bwt2
              - _virus_all_
-  FUNGI_GENOME_REFERENCE/
-
-   BLAST/
-
-    blastx/
-
-     FUNGI_blastx
-
-    blastn/
-
-     FUNGI_blastn
-
-   WG/
-
-    bwt2/
-
-     fungi_all
-
-    fungi_all.fna
-
-    fungi_all.fna.fai
-
-    genome_length.txt
-
-   ITS/
-
-    bwt2/
-
-     ITS_all
-
-  INVERTEBRATE_GENOME_REFERENCE/
-
-   BLAST/
-
-    blastx/
-
-     INVERTEBRATE_blastx
-
-    blastn/
-
-     INVERTEBRATE_blastn
-
-   WG/
-
-    bwt2/
-
-     invertebrate_all
-
-    genome_length.txt
-
-    invertebrate_wg_all.fna
-
-    invertebrate_wg_all.fna.fai
-
-  PROTOZOA_GENOME_REFERENCE/
-
-   BLAST/
-
-    blastx/
-
-     PROTOZOA_blastx
-
-    blastn/
-
-     PROTOZOA_blastn
-
-   WG/
-
-    bwt2/
-
-     protozoa_all
-
-    genome_length.txt
-
-    protozoa_wg_all.fna
-
-    protozoa_wg_all.fna.fai
+   - FUNGI_GENOME_REFERENCE
+     - BLAST
+         - blastn
+           - _FUNGI_blastn_
+     - WG
+         - _genome_length.txt_
+         - bwt2
+           - _fungi_all_
+     - ITS
+         - bwt2
+           - _ITS_all_
+   - INVERTEBRATE_GENOME_REFERENCE
+     - BLAST
+         - blastn
+           - _INVERTEBRATE_blastn_
+     - WG
+         - _genome_length.txt_
+         - bwt2
+           - _invertebrate_all_
+  - PROTOZOA_GENOME_REFERENCE
+     - BLAST
+         - blastn
+           - _PROTOZOA_blastn_
+     - WG
+         - _genome_length.txt_
+         - bwt2
+           - _protozoa_all_
