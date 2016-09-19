@@ -16,28 +16,23 @@ Create a directory named FUNGI_GENOME_REFERENCES/ and go inside it.
 
      If you were to peep at the fasta files we have downloaded you would see that the heading of the sequence is not useful to us, as it only contains the numeric ID given by [Ensembl] (http://fungi.ensembl.org/index.html). Fortunately, the directories are named after each species, so we can use the following  code to include the species name into the corresponding sequence of the multifasta:
 
-     `for f in "REFERENCES/FUNGI_GENOME_REFERENCE/ensembl/*/dna/*dna.toplevel.fa.gz"
+     `for f in "REFERENCES/FUNGI_GENOME_REFERENCE/all_genomes/*/dna/*dna.toplevel.fa.gz"
         do 
 	 spName=$(echo $f | rev | cut -d'/' -f3 | rev)
 	 zcat "$f" | sed "s/>/>$spName|/g"
         done > REFERENCES/FUNGI_GENOME_REFERENCE/WG/fungi_all.fna` 
 
-
-  7. Get length of each sequence
+  3. Get length of each sequence
 
      `samtools faidx REFERENCES/FUNGI_GENOME_REFERENCE/WG/fungi_all.fna` (generates index: fungi_all.fna.fai)
 
      `cut -f1-2 REFERENCES/FUNGI_GENOME_REFERENCE/WG/fungi_all.fna.fai > REFERENCES/FUNGI_GENOME_REFERENCE/WG/genome_length.txt` 
 
-  8. Create Bowtie2 genome index
+  4. Create Bowtie2 genome index
 
     `bowtie2-build REFERENCES/VIRUS_GENOME_REFERENCE/WG/virus_genome_all.fna REFERENCES/VIRUS_GENOME_REFERENCE/WG/bwt2/virus_all`
 
-  9. Create BLAST files
+  5. Create BLAST files
     - BLASTn
 
     `makeblastdb -in REFERENCES/VIRUS_GENOME_REFERENCE/WG/virus_genome_all.fna -parse_seqids -dbtype nucl -out /REFERENCES/VIRUS_GENOME_REFERENCE/BLAST/blastn/VIRUS_blastn`
-
-    - BLASTx
-
-    `makeblastdb -in /REFERENCES/VIRUS_GENOME_REFERENCE/WG/virus_protein_all.faa -parse_seqids -dbtype prot -out VIRUS_blastx`
