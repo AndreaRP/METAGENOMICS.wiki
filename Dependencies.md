@@ -10,6 +10,7 @@ You will need the following software:
 * [SAMtools (1.2 or superior)] (http://samtools.sourceforge.net/)
 * [FastQC (0.11.3 or superior)] (http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 * [Trimmomatic (0.33 or superior)] (http://www.usadellab.org/cms/?page=trimmomatic)
+* [twoBitToFa] (https://genome.ucsc.edu/goldenpath/help/twoBit.html)
 
 All these dependencies must be included in your $PATH for the pipeline to work without code editing.
 
