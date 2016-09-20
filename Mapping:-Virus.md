@@ -32,6 +32,6 @@ Note: This script should be run after [[filtering the host|Host filtering]] with
   - sampleName_virus_sorted.bam: sorted BAM file with the reads that mapped against the virus Whole Genome reference.
   - sampleName_virus_sorted.bam.bai: index of the BAM file.
   - sampleName_virus_mapping.log: .log file with a log of the mapping of virus virus DB.
-  - (sampleName_virus_mapped.sam: SAM file from mapping the processed files against virus Whole Genome reference. Intermediary file deleted on the run)
-  - (sampleName_virus_mapped.bam: BAM file from mapping the processed files against virus Whole Genome reference. Intermediary file deleted on the run)
+  - _(sampleName_virus_mapped.sam: SAM file from mapping the processed files against virus Whole Genome reference. Intermediary file deleted on the run)_
+  - _(sampleName_virus_mapped.bam: BAM file from mapping the processed files against virus Whole Genome reference. Intermediary file deleted on the run)_
 
