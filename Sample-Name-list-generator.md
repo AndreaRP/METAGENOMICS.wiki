@@ -16,7 +16,7 @@ The sample name will be the word before the first underscore ('\_') in the read 
 
 ## I/O
 
-- Input Files (In ANALYSIS/00-reads/)
+- **Input Files** (In ANALYSIS/00-reads/)
    - sampleName1\_\*R1\*.fastq.gz
    - sampleName1\_\*R2\*.fastq.gz
    - sampleName2\_\*R1\*.fastq.gz
@@ -27,5 +27,5 @@ The sample name will be the word before the first underscore ('\_') in the read 
    - sampleNameN\_\*R1\*.fastq.gz
    - sampleNameN\_\*R2\*.fastq.gz
 
-- Output Files (in ANALYSIS/)
+- **Output Files** (in ANALYSIS/)
   - samples_id.txt: File containing a list with the name of each sample. 
