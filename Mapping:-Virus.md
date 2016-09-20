@@ -1,4 +1,4 @@
-## Usage:
+## Usage
 
 ##### Single sample: [mapper_virus.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/mapper_virus.sh)
 
