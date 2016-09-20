@@ -29,7 +29,7 @@ Note: To run any of wrapper scripts above you must have generated the sample nam
   - 2. Assembles fastq files with spades.
   - 3. Runs quast to check alignment quality
 
-Note: This script should be run after [[mapping|Mapping]] with a [[reference|Reference]].
+Note: This script should be run after [[mapping|Mapping]] with a [[reference|References]].
 
 ##I/O
 - **Arguments**:
