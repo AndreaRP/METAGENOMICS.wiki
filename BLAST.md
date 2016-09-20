@@ -2,7 +2,7 @@
 
 ##### Single sample: [blast.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/blast.sh)
 
-   `bash assembly.sh [SAMPLE_ORGANISM_DIR]`
+   `bash assembly.sh [SAMPLE_ORGANISM_DIR] [REFERENCE_BLAST_DIR]`
 
 ##### Multiple samples: 
 ###### Bacteria: [wrapper_bacteria_blast.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/wrapper_bacteria_blast.sh)
