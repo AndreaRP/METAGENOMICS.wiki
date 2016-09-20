@@ -12,7 +12,7 @@ Aligning consists in comparing each of our reads to a reference sequence. The co
 Imagine we are mapping our reads with the virus database. If one of the reads aligned perfectly with part of the reference sequence of 'Human influenza A (H7N9)' we could be reasonably sure that that read came from that virus,  which was present in the sample and we would know exactly in what position in the genome it was. 
 
 Of course, in real life matters are not so simple. Sequencing and mapping errors are common (not to mention contamination and other methodology errors), and we have to be prepared to accept some degree of uncertainty into our analysis.
-For instance, when mapping the same read can be assigned to more than one group and we must rely on the next steps of the analysis for a reliable taxonomic classification.
+For instance, when mapping, the same read can be assigned to more than one group and we must rely on the next steps of the analysis for a reliable taxonomic classification.
 
 ## Hands on
 #### Previously, in Metaganomics....
