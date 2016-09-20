@@ -2,7 +2,7 @@
 
 ##### Single sample: [assembly.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/assembly.sh)
 
-   `assembly [MAPPED_READ_DIR]`
+   `bash assembly.sh [MAPPED_READ_DIR]`
 
 ##### Multiple samples: 
 ###### Bacteria: [wrapper_bacteria_assembly.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/wrapper_bacteria_assembly.sh)
