@@ -1,5 +1,7 @@
 ## Theory
-So 
+So we already understand what our [[reads|Explain: NGS]] are and why we need to [[trim|Explain: Quality control]] them. 
+
+Reads by their own are little more than just random letters, in order to get information from them we must observe them in a context. For our purpose, the context is the identity of the organism genome they come from and their location in that genome.
 
 
 ## Hands on
