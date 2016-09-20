@@ -1,4 +1,4 @@
-## Usage:
+## Usage
 
 ##### Single sample: [mapper_bac.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/mapper_bac.sh)
 
