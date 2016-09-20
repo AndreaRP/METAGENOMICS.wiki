@@ -2,7 +2,7 @@
 
 ##### Single sample: [mapper_bac.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/mapper_bac.sh)
 
-   `bash mapper_bacteria.sh [HOST_FREE_READS_DIR]`
+   `bash mapper_bacteria.sh [BACTERIA_GENOME_REFERENCE] [HOST_FREE_READS_DIR]`
 
 ##### Multiple samples: [wrapper_bacteria_mapper.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/wrapper_bacteria_mapper.sh)
 
