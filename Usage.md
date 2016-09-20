@@ -14,7 +14,7 @@ Great! So you have made sure you have everything you need to make this run. Let'
 4. [[Assembly]]: Tries to assemble the reads in each group (bacteria, virus, fungi and parasite) to make longer contigs.
 5. [[Blast]]: Runs blast of each of the contigs generated in the previous step against the corresponding database.
 6. [[Coverage]]: Calculates the coverage for each of the genomes in the reference and creates depth graphs. 
-     Note this step can be done immediately after the third step [[Mapping]].
+     Note this step can be done immediately after the third step ([[Mapping]]).
 7. [[Generating Results|Results]]
 
 ## But I want to analyze several samples at once
