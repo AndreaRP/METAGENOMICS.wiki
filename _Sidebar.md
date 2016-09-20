@@ -21,6 +21,7 @@
    6. [[Results]]
 - [[Directory Structure]]
 - [[What am I doing??]]
+  - [[NGS|Explain: NGS]]
   - [[Quality control|Explain Quality control]]
   - [[Mapping|Explain: Mapping]]
   - [[Assembly|Explain: Assembly]]
