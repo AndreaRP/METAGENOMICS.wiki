@@ -1,4 +1,4 @@
-To get the sample name of each of your samples you can run [samplesID_gen.sh] (METAGENOMICS/samplesID_gen.sh)
+To get the sample name of each of your samples you can run [samplesID_gen.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/samplesID_gen.sh)
 
 ## Usage
 
