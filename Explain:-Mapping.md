@@ -1,8 +1,16 @@
 ## Theory
 So we already understand what our [[reads|Explain: NGS]] are and why we need to [[trim|Explain: Quality control]] them. 
 
-But even beautifully trimmed reads by their own are little more than just random letters. In order to get information from them we must observe them in a context. For our purpose, the context is the identity of the organism genome they come from and their location in that genome.
+But even beautifully trimmed reads by their own are little more than just random letters. In order to get information from them we must observe them in a context. For our purpose, the context is the identity of the organism they come from and their location in it's genome.
 
+#### Alignment and mapping
+
+Aligning consists in comparing each of our reads to a reference sequence. The concept is as simple as that (even if the algorithm is not). When mapping, the algorithm will try to find a segment in the reference sequence which matches the read (tolerating a certain amount of mismatches); ideally each read would match only one position in the reference genome, thus providing us with the context we were looking for. 
+
+
+
+
+Imagine we are mapping our reads with the virus database. If one of the reads aligned perfectly with part of the reference sequence of 'Human influenza A (H7N9)' we could be reasonably sure that the read came from that virus,  which was present in the sample and we would know exactly what portion of the genome it was. 
 
 ## Hands on
 #### Previously, in Metaganomics....
