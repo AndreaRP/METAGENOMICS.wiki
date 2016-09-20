@@ -1,5 +1,3 @@
-The script you will be using to remove the host is 
-
 ## Usage
 
 ##### Single sample: [host_removal.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/host_removal.sh)
