@@ -1,0 +1,4 @@
+- 1. Creates necessary directories. 
+- 2. Assembles fastq files with spades.
+- 3. Runs quast to check alignment quality
+- Note: this script must be run only after mapping against a reference with the appropiate mapper_organism.sh script.
