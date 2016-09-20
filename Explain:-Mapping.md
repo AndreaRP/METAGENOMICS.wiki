@@ -1,3 +1,8 @@
+## Theory
+So 
+
+
+## Hands on
 #### Previously, in Metaganomics....
 
 Before being able to start mapping, you should have performed a [[quality control|Quality control]] of your raw reads. Neatness is important!
