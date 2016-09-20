@@ -27,9 +27,9 @@ Note: To run [wrapper_preprocessing.sh] (https://github.com/AndreaRP/METAGENOMIC
 - **Input Directory:**
   - rawDir= Directory where the raw reads are located (ANALYSIS/00-reads/)
 
-- **Input files**: (In rawDir)
-  - sampleName\_\*\_R1_*.fastq.gz
-  - sampleName\_\*\_R2_*.fastq.gz
+    - Input files: (In rawDir)
+      - sampleName\_\*\_R1_*.fastq.gz
+      - sampleName\_\*\_R2_*.fastq.gz
 
 - **Output Directories:**
   - samplePreProQCDir = Raw reads quality analysis directory. (ANALYSIS/01-fastqc/sampleName)
