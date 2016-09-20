@@ -24,7 +24,7 @@ Before being able to start mapping, you should have performed a [[quality contro
 So we have [[trimmed|Quality control]] the reads and we are ready to find out what our samples are hiding. The next thing we should do is deciding to what organism each read belongs. Of course, there are thousands of possibilities so we will start by loosely assigning reads to broad categories; that is where mapping comes in. The following steps explain briefly how to achieve this.
 
 #### 1. [[Host filtering]]
-We already know the host DNA is there, and we don't want it confusing the computer and meddling with the rest of the analysis. [[Here|Host filtering]] you can get instructions to filter the host off your reads.
+The first thing to do is getting rid of the host reads. We already know the host DNA is there, and we don't want it confusing the computer and meddling with the rest of the analysis. [[Here|Host filtering]] you can get instructions to filter the host off your reads.
 
 #### 2. Lax classification
 Once we have only host-free reads we can start assigning the reads to taxonomy groups. This software differentiates between 4 main groups.  
