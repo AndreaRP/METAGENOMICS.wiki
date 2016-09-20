@@ -7,10 +7,12 @@ But even beautifully trimmed reads by their own are little more than just random
 
 Aligning consists in comparing each of our reads to a reference sequence. The concept is as simple as that (even if the algorithm is not). When mapping, the algorithm will try to find a segment in the reference sequence which matches the read (tolerating a certain amount of mismatches); ideally each read would match only one position in the reference genome, thus providing us with the context we were looking for. 
 
+![Alignment image](https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/IMG/alignment.png)
 
+Imagine we are mapping our reads with the virus database. If one of the reads aligned perfectly with part of the reference sequence of 'Human influenza A (H7N9)' we could be reasonably sure that that read came from that virus,  which was present in the sample and we would know exactly in what position in the genome it was. 
 
-
-Imagine we are mapping our reads with the virus database. If one of the reads aligned perfectly with part of the reference sequence of 'Human influenza A (H7N9)' we could be reasonably sure that the read came from that virus,  which was present in the sample and we would know exactly what portion of the genome it was. 
+Of course, in real life matters are not so simple. Sequencing and mapping errors are common (not to mention contamination and other methodology errors), and we have to be prepared to accept some degree of uncertainty into our analysis.
+For instance, when mapping the same read can be assigned to more than one group and we must rely on the next steps of the analysis for a reliable taxonomic classification.
 
 ## Hands on
 #### Previously, in Metaganomics....
