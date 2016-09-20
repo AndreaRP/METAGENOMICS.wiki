@@ -34,12 +34,13 @@ Note: This script should be run after [[filtering the host|Host filtering]] with
   - sampleName_WG_bacteria_sorted.bam: sorted BAM file with the reads that mapped against the bacteria Whole Genome reference.
   - sampleName_WG_bacteria_sorted.bam.bai: index of the BAM file.
   - sampleName_WG_bacteria_mapping.log: .log file with a log of the mapping of bacteria WG DB.
+  - _(sampleName_WG_bacteria_mapped.sam: SAM file from mapping the processed files against bacteria Whole Genome reference. Intermediary file deleted on the run)_
+  - _(sampleName_WG_bacteria_mapped.bam: BAM file from mapping the processed files against bacteria Whole Genome reference. Intermediary file deleted on the run)_
   - sampleName_bacteria_R1_16S.fastq: .fastq file with R1 reads that mapped the bacteria 16S DB.
   - sampleName_bacteria_R2_16S.fastq: .fastq file with R2 reads that mapped the bacetria 16S DB.
   - sampleName_bacteria_sorted_16S.bam: sorted BAM file with the reads that mapped against the bacteria 16S reference.
   - sampleName_bacteria_sorted.bam_16S.bai: index of the BAM file.
   - sampleName_bacteria_mapping_16S.log: .log file with a log of the mapping of bacteria 16S DB.
   - _(sampleName_bacteria_mapped_16S.sam: SAM file from mapping the processed files against bacteria 16S reference. Intermediary file deleted on the run)_
-  - _(sampleName_WG_bacteria_mapped.sam: SAM file from mapping the processed files against bacteria Whole Genome reference. Intermediary file deleted on the run)_
-  - _(sampleName_WG_bacteria_mapped.bam: BAM file from mapping the processed files against bacteria Whole Genome reference. Intermediary file deleted on the run)_
+  - _(sampleName_bacteria_mapped_16S.bam: BAM file from mapping the processed files against bacteria 16S reference. Intermediary file deleted on the run)_
 
