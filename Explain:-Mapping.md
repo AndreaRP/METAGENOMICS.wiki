@@ -36,4 +36,4 @@ Once we have only non-host reads we can start assigning the reads to taxonomy gr
 
 Please note there is no specific order in which the group classification must be done, they can even be run simultaneously.
 
-IMPORTANT! You can run one or more than one mapping scripts, but keep in mind that you will only be able to proceed to more precise organism classification if the corresponding mapping has been previously done. That is, if you run fungi and virus mapping scripts you will be able to find out later on which virus strains and fungi species there are in your sample but not bacteria or parasites.  
+IMPORTANT! You can run one or more than one mapping scripts, but keep in mind that you will only be able to proceed to more precise organism classification if the corresponding mapping has been previously done. That is, if you run fungi and virus mapping scripts you will be able to find out later on which virus strains and fungi species there are in your sample but not which bacteria or parasites.  
