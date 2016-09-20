@@ -20,7 +20,7 @@ Note: This script should be run after [[filtering the host|Host filtering]] with
 ##I/O
 - **Arguments**:
   - $1 (virDB) = Directory of parasite reference genome (REFERENCES/VIRUS_GENOME_REFERENCE/).
-  - $2 (sampleDir) = Directory containing noHost files. (ANALYSIS/04-noHost/sampleName/)
+  - $2 (sampleDir) = Directory containing host-free files. (ANALYSIS/04-noHost/sampleName/)
 
 - **Input Files**: (In ANALYSIS/04-noHost/sampleName/)
   - sampleName_noHost_R1.fastq: fastq file with the R1 reads of the sample after filtering the host.
