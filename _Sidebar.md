@@ -21,4 +21,10 @@
   - [[Results]]
 - [[Directory Structure]]
 - [[What am I doing??]]
+  - [[Quality control|Explain Quality control]]
+  - [[Mapping|Explain: Mapping]]
+  - [[Assembly|Explain: Assembly]]
+  - [[Coverage|Explain: Coverage]]
+  - [[BLAST|Explain: Blast]]
+
  
