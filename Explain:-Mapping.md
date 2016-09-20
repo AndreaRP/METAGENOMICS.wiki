@@ -27,7 +27,7 @@ So we have [[trimmed|Quality control]] the reads and we are ready to find out wh
 The first thing to do is getting rid of the host reads. We already know the host DNA is there, and we don't want it confusing the computer and meddling with the rest of the analysis. [[Here|Host filtering]] you can get instructions to filter the host off your reads.
 
 #### 2. Lax classification
-Once we have only host-free reads we can start assigning the reads to taxonomy groups. This software differentiates between 4 main groups.  
+Once we have only no-host reads we can start assigning the reads to taxonomy groups. This software differentiates between 4 main groups.  
  
  - [[Bacteria|Mapping: Bacteria]]: gets the reads assigned to bacteria after mapping against the bacteria reference genomes. It uses both 16S classification and Whole Genomes.
  - [[Virus| Mapping: Virus]]: gets the reads assigned to virus after mapping against the virus reference genomes. 
