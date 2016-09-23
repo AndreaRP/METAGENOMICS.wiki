@@ -29,7 +29,7 @@ Note: To run any of wrapper scripts above you must have generated the sample nam
   - 2. Calculates coverage using [bedtools] (http://bedtools.readthedocs.io/en/latest/).
   - 3. Creates coverage files and graphs using an [R script] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/graphs_coverage.R).
 
-Note: This script can only be run after [[mapping|Mapping]].
+Note: This script can only be run after mapping.
 
 ##I/O
 - **Arguments**:
