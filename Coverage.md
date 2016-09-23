@@ -38,7 +38,7 @@ Note: This script can only be run after mapping.
 
 - **Input Files**: 
   - genomeLength: List of the length of each of the genomes in the reference DB- (REFERENCES/ORGANISM_GENOME_REFERENCE/WG/genome_length.txt)
-  - sampleBam: BAM file of the sample generated after [[mapping|Mapping]]. (ANALYSIS/xx-organism/sampleName/reads/)
+  - sampleBam: BAM file of the sample generated after mapping. (ANALYSIS/xx-organism/sampleName/reads/)
 
 - **Output files**:(In ANALYSIS/xx-organism/sampleName/coverage)
   - sampleName_genome_coverage.txt: Coverage file from the BAM file.
