@@ -1,0 +1,1 @@
+Results are presented in html to make them easy to navigate and understand. For the web page to function properly it must be placed in the same directory as the js, css and img folder.
