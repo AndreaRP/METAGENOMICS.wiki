@@ -15,3 +15,5 @@ To create the quality html:
 
 
     `perl ../createHTML.pl`
+
+The formated html report can be accessed through report.html
