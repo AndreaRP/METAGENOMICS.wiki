@@ -16,4 +16,4 @@ To create the quality html:
 
     `perl ../createHTML.pl`
 
-The formated html report can be accessed through report.html
+The formated html report can be accessed through report.html. The table.html and template.html files can be deleted now.
