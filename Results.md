@@ -3,7 +3,7 @@ Results are presented in html to make them easy to navigate and understand. For 
 To create the quality html:
 
 
-1. Create a new folder inside 99-stats named data
+1. Create a new folder inside 99-stats named data and move all the sample reports inside
 
 2. Copy the css and js directories inside 99-stats
 
