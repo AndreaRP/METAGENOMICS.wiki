@@ -9,9 +9,9 @@ To create the quality html:
 
 3. Copy the template file inside 99-stats.
 
-3. from inside 99-stats execute:
+3. From inside 99-stats execute:
 
-    `perl ../listFastQCReports.pl ./data > table.html`
+    `perl path/to/listFastQCReports.pl ./data > table.html`
 
 
     `perl ../createHTML.pl`
