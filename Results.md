@@ -14,6 +14,6 @@ To create the quality html:
     `perl path/to/listFastQCReports.pl ./data > table.html`
 
 
-    `perl ../createHTML.pl`
+    `perl path/to/createHTML.pl`
 
 The formated html report can be accessed through report.html. The table.html and template.html files can be deleted now.
