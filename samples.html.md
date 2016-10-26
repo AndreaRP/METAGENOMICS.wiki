@@ -39,15 +39,15 @@ Standard Deviation of the depth of coverage of a given genome.
 * Coverage median:               
 Median of the depth of coverage of a given genome.       
 * x1-x4 depth:               
-% of the genome with a depth between 1x and 4x.     
+x/1 of the genome with a depth between 1x and 4x.     
 * x5-x9 depth:               
-% of the genome with a depth between 5x and 9x.             
+x/1 of the genome with a depth between 5x and 9x.             
 * x10-x19 depth:               
-% of the genome with a depth between 10x and 19x.         
+x/1 of the genome with a depth between 10x and 19x.         
 * =>x20 depth:               
-% of the genome with a depth equal or above 20x.             
+x/1 of the genome with a depth equal or above 20x.             
 * Total coverage:               
-% of the genome covered in at least 1x depth.             
+x/1 of the genome covered in at least 1x depth.             
 * Coverage graph:               
 Graph of the genome coverage.          
  
