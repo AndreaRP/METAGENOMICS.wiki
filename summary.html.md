@@ -5,7 +5,8 @@ This page contains the results overview.
 
 #### Where does this data come from?   
 The data used for each pie chart comes from selecting the best blast hit of each contig in the sample (The contigs are assembled in the [[Assembly]] step from the reads previously mapped to an organsim database). The best hit is obtained by getting the maximum value after sorting by Bit score, e-value and nucleotide identity, in that order.         
-Given the following blast result:           
+Given the following blast result:         
+       
 ![example table](https://github.com/AndreaRP/Project_img/blob/master/example.png)
 
 - **Contig1**    
