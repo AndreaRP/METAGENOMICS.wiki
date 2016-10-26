@@ -10,15 +10,15 @@ The report should be opened with an updated web browser
 `bash generate_results.sh`
 
 ## In a nutshell...
-  - 1. Copies web utilities into RESULTS/ (css, img, js...). 
-  - 2. Generate [info.html](https://github.com/AndreaRP/METAGENOMICS/wiki/info.html).
-  - 3. Generate quality reports of each sample. (with [listFastQCReports.pl](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/html/quality/listFastQCReports.pl) and [createHTML.pl](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/html/quality/createHTML.pl)).
-  - 4. Generate [quality.html](https://github.com/AndreaRP/METAGENOMICS/wiki/quality.html).
-  - 5. Generates merged results table (with [mergeResults.R](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/mergeResults.R)).
-  - 6. Generates results web table for each sample and organism. (with script [createResultHtml.sh](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/createResultHtml.sh)).
-  - 7. Generates [samples.html](https://github.com/AndreaRP/METAGENOMICS/wiki/samples.html).
-  - 8. Generates statistics of each sample and organism(with script [statistics.sh](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/statistics.sh)).
-  - 9. Generates result [summary.html](https://github.com/AndreaRP/METAGENOMICS/wiki/summary.html).
+   1. Copies web utilities into RESULTS/ (css, img, js...). 
+   2. Generate [info.html](https://github.com/AndreaRP/METAGENOMICS/wiki/info.html).
+   3. Generate quality reports of each sample. (with [listFastQCReports.pl](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/html/quality/listFastQCReports.pl) and [createHTML.pl](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/html/quality/createHTML.pl)).
+   4. Generate [quality.html](https://github.com/AndreaRP/METAGENOMICS/wiki/quality.html).
+   5. Generates merged results table (with [mergeResults.R](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/mergeResults.R)).
+   6. Generates results web table for each sample and organism. (with script [createResultHtml.sh](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/createResultHtml.sh)).
+   7. Generates [samples.html](https://github.com/AndreaRP/METAGENOMICS/wiki/samples.html).
+   8. Generates statistics of each sample and organism(with script [statistics.sh](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/statistics.sh)).
+   9. Generates result [summary.html](https://github.com/AndreaRP/METAGENOMICS/wiki/summary.html).
 
 Note: To run this script you must have generated the sample name list with [[Sample Name list generator]] and all the analysis steps.
 
