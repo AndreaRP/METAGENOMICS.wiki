@@ -36,7 +36,7 @@ Minimum value of the depth of coverage of a given genome.
 Maximum value of the depth of coverage of a given genome.             
 ##### Coverage SD:               
 Standard Deviation of the depth of coverage of a given genome.          
-##### Cov median:               
+##### Coverage median:               
 Median of the depth of coverage of a given genome.       
 ##### x1-x4 depth:               
 % of the genome with a depth between 1x and 4x.     
@@ -45,7 +45,11 @@ Median of the depth of coverage of a given genome.
 ##### x10-x19 depth:               
 % of the genome with a depth between 10x and 19x.         
 ##### =>x20 depth:               
-% of the genome with a depth equal or above 20x.     
-
-  
-
+% of the genome with a depth equal or above 20x.             
+##### Total coverage:               
+% of the genome covered in at least 1x depth.             
+##### Coverage graph:               
+Graph of the genome coverage.          
+ 
+#### What does this web result look like?
+![samples.html example](https://github.com/AndreaRP/Project_img/blob/master/samples.png)
