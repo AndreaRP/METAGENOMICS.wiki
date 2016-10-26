@@ -10,7 +10,7 @@ The report should be opened with an updated web browser
 `bash generate_results.sh`
 
 ## In a nutshell...
-  - 1. Copies web utilities (css, img, js...). 
+  - 1. Copies web utilities into RESULTS/ (css, img, js...). 
   - 2. Generate [info.html](https://github.com/AndreaRP/METAGENOMICS/wiki/info.html).
   - 3. Generate quality reports of each sample. (with [listFastQCReports.pl](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/html/quality/listFastQCReports.pl) and [createHTML.pl](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/html/quality/createHTML.pl)).
   - 4. Generate [quality.html](https://github.com/AndreaRP/METAGENOMICS/wiki/quality.html).
