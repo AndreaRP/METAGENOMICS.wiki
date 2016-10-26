@@ -32,7 +32,7 @@ Organism3=0
 Organism4=2              
 
 Now we can generate the pie chart...            
-![pieChart example](https://github.com/AndreaRP/Project_img/blob/master/pieChart.png)
+![pieChart example](https://github.com/AndreaRP/Project_img/blob/master/examplePie.png)
             
  
 
