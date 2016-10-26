@@ -25,11 +25,11 @@ Contig6 has aligned once with Organism1, so that is it's best hit.
 Contig7 has aligned once with Organism4, so that is it's best hit.          
 
 
-If we now count the number of times each Organism is best Hit we get the following table:         
-**Organism1**=4 (Contig1, Contig3, Contig5, Contig6).                          
-**Organism2**=1 (Contig2).            
-**Organism3**=0           
-**Organism4**=2 (Contig4, Contig7).                        
+If we now count the number of times each Organism is best Hit we get the following:         
+- **Organism1** = 4 (Contig1, Contig3, Contig5, Contig6).                          
+- **Organism2** = 1 (Contig2).            
+- **Organism3** = 0           
+- **Organism4** = 2 (Contig4, Contig7).                        
 
 With that we can generate the pie chart...            
 ![pieChart example](https://github.com/AndreaRP/Project_img/blob/master/examplePie.png)
