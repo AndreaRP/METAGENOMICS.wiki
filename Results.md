@@ -20,8 +20,8 @@ Note: To run this script you must have generated the sample name list with [[Sam
   - 5. Generates merged results table (with [mergeResults.R](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/mergeResults.R)).
   - 6. Generates results web table for each sample and organism. (with script [createResultHtml.sh](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/createResultHtml.sh)).
   - 7. Generates [samples.html](https://github.com/AndreaRP/METAGENOMICS/wiki/samples.html).
-  - 7. Generates statistics of each sample and organism(with script [statistics.sh](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/statistics.sh)).
-  - 8. Generates result [summary.html](https://github.com/AndreaRP/METAGENOMICS/wiki/summary.html).
+  - 8. Generates statistics of each sample and organism(with script [statistics.sh](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/statistics.sh)).
+  - 9. Generates result [summary.html](https://github.com/AndreaRP/METAGENOMICS/wiki/summary.html).
 
 Note: This script must be run after [[assemblying|Assembly]] the reads into contigs.
 
