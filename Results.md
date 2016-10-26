@@ -9,9 +9,6 @@ The report should be opened with an updated web browser
 
 `bash generate_results.sh`
 
-
-Note: To run this script you must have generated the sample name list with [[Sample Name list generator]] and all the analysis steps.
-
 ## In a nutshell...
   - 1. Copies web utilities into RESULTS/ (css, img, js...). 
   - 2. Generate [info.html](https://github.com/AndreaRP/METAGENOMICS/wiki/info.html).
@@ -23,7 +20,7 @@ Note: To run this script you must have generated the sample name list with [[Sam
   - 8. Generates statistics of each sample and organism(with script [statistics.sh](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/statistics.sh)).
   - 9. Generates result [summary.html](https://github.com/AndreaRP/METAGENOMICS/wiki/summary.html).
 
-Note: This script must be run after [[assemblying|Assembly]] the reads into contigs.
+Note: To run this script you must have generated the sample name list with [[Sample Name list generator]] and all the analysis steps.
 
 ##I/O
 
