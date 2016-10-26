@@ -2,7 +2,7 @@
 
 #### Where does this data come from?
 
-The data in this table comes from the combined results of running blast and getting the coverage of each genome present in the sample. For each sample, divided by organism group, a table is presented with the following information:
+The data in this table comes from the combined results of running blast and getting the coverage of each genome of the reference that aligned to the sample. For each sample, divided by organism group, a table is presented with the following information:
 
 * **Reference Id**:      
 Accession used in the reference database for the genome.  
