@@ -51,5 +51,5 @@ Median of the depth of coverage of a given genome.
 * Coverage graph:               
 Graph of the genome coverage.          
  
-#### What does this web result look like?
+#### How does the samples.html look like?
 ![samples.html example](https://github.com/AndreaRP/Project_img/blob/master/samples.png)
