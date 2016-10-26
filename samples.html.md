@@ -5,7 +5,7 @@
 The data in this table comes from the combined results of running blast and getting the coverage of each genome of the reference that aligned to the sample. A table is presented for each sample and then for each organism group with the following information:
 
 * **Reference Id**:      
-Accession used in the reference database for the genome.  
+Accession used in the reference database for the genome which aligned to a contig of the sample.  
 * **Reference name**:         
 Name of the organism.  
 * **% of identical matches**:            
