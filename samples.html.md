@@ -25,7 +25,27 @@ Position of the reference sequence base pair in which the alignment started.
 ##### End of alignment in subject:                 
 Position of the reference sequence base pair in which the alignment ended.     
 ##### Expect value:                    
-Hits that can be expected to occur by chance when searching a database of a particular size.  For example, an E-value of 0.05 means that this similarity has a 5 in 100 (1 in 20) chance of occurring by chance alone. It is a good measure of the background noise. The closer to zero the more "significant", though the calculation of the E value takes into account the length of the query sequence and the size of the database, so shorter alignments always have higher values; even if the match is perfect, only because they have a higher probability of occurring in the database purely by chance.             
+Hits that can be expected to occur by chance when searching a database of a particular size.  For example, an E-value of 0.05 means that this similarity has a 5 in 100 chance of occurring by chance alone. It is a good measure of the background noise. The closer to zero the more "significant", though the calculation of the E value takes into account the length of the query sequence and the size of the database, so shorter alignments always have higher values; even if the match is perfect, only because they have a higher probability of occurring in the database purely by chance.             
 ##### Bit score:                  
 The bit score gives an indication of how good the alignment is. A certain score is pre-assigned for match, mismatch and gap which the algorithm then uses to calculate the global score of the alignment. Matches have a positive value while mismatches and gaps have a negative one, so the higher the score, the better the alignment.        
-##### Coverage mean: 
+##### Coverage mean:         
+Mean value of the depth of coverage of a given genome.            
+##### Coverage min:               
+Minimum value of the depth of coverage of a given genome.             
+##### Maximum coverage:               
+Maximum value of the depth of coverage of a given genome.             
+##### Coverage SD:               
+Standard Deviation of the depth of coverage of a given genome.          
+##### Cov median:               
+Median of the depth of coverage of a given genome.       
+##### x1-x4 depth:               
+% of the genome with a depth between 1x and 4x.     
+##### x5-x9 depth:               
+% of the genome with a depth between 5x and 9x.             
+##### x10-x19 depth:               
+% of the genome with a depth between 10x and 19x.         
+##### =>x20 depth:               
+% of the genome with a depth equal or above 20x.     
+
+  
+
