@@ -34,7 +34,7 @@ If we now count the number of times each Organism is Best Hit we get the followi
 With that we can generate the pie chart...            
 ![pieChart example](https://github.com/AndreaRP/Project_img/blob/master/examplePie.png)
             
- 
+ This is done for each sample and each organism.           
 
 #### How does the summary.html page look like?
 ![summary.html example](https://github.com/AndreaRP/Project_img/blob/master/summary.png)
