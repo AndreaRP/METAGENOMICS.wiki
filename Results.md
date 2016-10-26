@@ -24,7 +24,7 @@ Note: To run this script you must have generated the sample name list with [[Sam
 
 ##I/O
 
-- **Output files**: (In ANALYSIS/xx-organism/sampleName/blast/)
+- **Output files**: (In RESULTS/)
     * [summary.html](https://github.com/AndreaRP/METAGENOMICS/wiki/summary.html): File with the samples overview. 
 
     * [samples.html](https://github.com/AndreaRP/METAGENOMICS/wiki/samples.html): File with a detailed by sample and by organism results.
