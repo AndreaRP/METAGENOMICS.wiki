@@ -2,7 +2,7 @@
 
 #### Where does this data come from?
 
-The data in this table comes from the combined results of running [[blast| BLAST]] and calculating the [[coverage| Coverage]] of each genome of the reference that aligned to the sample. A table is presented for each sample and then for each organism group with the following information:
+The data in this table comes from the combined results of running [[blast| BLAST]] and calculating the [[coverage| Coverage]] of each genome of the reference that aligned to the sample. A table is presented for each organism group in each sample with the following information:
 
 * **Reference Id**:      
 Accession used in the reference database for the genome which aligned to a contig of the sample.  
