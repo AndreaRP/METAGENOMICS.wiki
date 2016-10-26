@@ -49,7 +49,7 @@ x/1 of the genome with a depth equal or above 20x.
 * **Total coverage**:               
 x/1 of the genome covered in at least 1x depth.             
 * **Coverage graph**:               
-Graph of the genome coverage.          
+Pdf file with the graph of the genome coverage.          
  
 #### How does the samples.html look like?
 ![samples.html example](https://github.com/AndreaRP/Project_img/blob/master/samples.png)
