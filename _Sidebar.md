@@ -20,7 +20,7 @@
    5. [[Coverage]]
    6. [[Results]]
       - [[Summary|summary.html]]
-      - [[By sample|samples.html]]
+      - [[By Sample|samples.html]]
       - [[Quality|quality.html]]
       - [[Info|info.html]]
 - [[Directory Structure]]
