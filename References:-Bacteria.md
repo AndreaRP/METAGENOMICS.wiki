@@ -21,7 +21,8 @@ Create a directory named BACTERIA_GENOME_REFERENCES/ and go inside it.
 The offrate option will make the index building a little slower, but will provide faster mapping later.    
   5. Get length of each 16S sequence
 
-     `samtools faidx BACTERIA_GENOME_REFERENCE/16/bact_16S.fasta` (generates index: bact_16S.fasta.fai)
+     `samtools faidx BACTERIA_GENOME_REFERENCE/16/bact_16S.fasta`       
+(generates index: bact_16S.fasta.fai)
 
      `cut -f1-2 BACTERIA_GENOME_REFERENCE/16S/bact_16S.fasta.fai > BACTERIA_GENOME_REFERENCE/16S/16S_seq_length.txt` 
 
