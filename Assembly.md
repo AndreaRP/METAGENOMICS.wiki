@@ -1,3 +1,6 @@
+## Graph    
+<img src="https://github.com/AndreaRP/Project_img/blob/master/assembly.png" width="600">      
+
 ## Usage
 
 ##### Single sample: [assembly.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/assembly.sh)
