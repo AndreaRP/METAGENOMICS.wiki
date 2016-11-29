@@ -1,5 +1,6 @@
 ## Graph    
-<img src="https://github.com/AndreaRP/Project_img/blob/master/mapping_fungi.png" width="600">    
+<img src="https://github.com/AndreaRP/Project_img/blob/master/mapping_fungi.png" width="600">      
+
 ## Usage
 
 ##### Single sample: [mapper_fungi.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/mapper_fungi.sh)
