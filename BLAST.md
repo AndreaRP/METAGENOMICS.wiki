@@ -1,3 +1,6 @@
+## Graph    
+<img src="https://github.com/AndreaRP/Project_img/blob/master/BLAST.png" width="600">      
+
 ## Usage
 
 ##### Single sample: [blast.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/blast.sh)
