@@ -1,3 +1,6 @@
+## Graph    
+<img src="https://github.com/AndreaRP/Project_img/blob/master/mapping_virus.png" width="600">    
+
 ## Usage
 
 ##### Single sample: [mapper_virus.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/mapper_virus.sh)
