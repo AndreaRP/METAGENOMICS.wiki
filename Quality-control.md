@@ -1,5 +1,5 @@
 ## Graph    
-<img src="https://github.com/AndreaRP/Project_img/blob/master/Preprocessing_generic.png" width="100">       
+<img src="https://github.com/AndreaRP/Project_img/blob/master/Preprocessing_generic.png" width="400">       
 
 ## Usage
 
