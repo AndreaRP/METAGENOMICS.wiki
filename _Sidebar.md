@@ -9,7 +9,7 @@
  - [[Protozoa|References: Protozoa]]
 - [[Usage]]
    1. [[Quality control]]
-   2. Mapping
+   2. [[Mapping]]
       - [[Host filtering]]
       - [[Bacteria|Mapping: Bacteria]]
       - [[Virus|Mapping: Virus]]
