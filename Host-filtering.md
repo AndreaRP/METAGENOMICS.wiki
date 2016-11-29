@@ -1,3 +1,6 @@
+## Graph    
+<img src="https://github.com/AndreaRP/Project_img/blob/master/host_filtering.png" width="600">    
+
 ## Usage
 
 ##### Single sample: [host_removal.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/host_removal.sh)
