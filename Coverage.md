@@ -1,3 +1,6 @@
+## Graph    
+<img src="https://github.com/AndreaRP/Project_img/blob/master/coverage.png" width="600">      
+
 ## Usage
 
 ##### Single sample: [coverage.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/coverage.sh)
