@@ -1,3 +1,6 @@
+## Graph    
+<img src="https://github.com/AndreaRP/Project_img/blob/master/mapping_parasite.png" width="600">      
+
 ## Usage
 
 ##### Single sample: [mapper_parasite.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/mapper_parasite.sh)
