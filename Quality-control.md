@@ -1,3 +1,6 @@
+## Graph    
+<img src="https://github.com/AndreaRP/Project_img/blob/master/Preprocessing_generic.png" width="100">       
+
 ## Usage
 
 ##### Single sample: [preprocessing.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/preprocessing.sh)
