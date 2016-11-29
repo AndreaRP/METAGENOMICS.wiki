@@ -1,3 +1,5 @@
+## Graph    
+<img src="https://github.com/AndreaRP/Project_img/blob/master/mapping_bact.png" width="600">    
 ## Usage
 
 ##### Single sample: [mapper_bac.sh] (https://github.com/AndreaRP/METAGENOMICS/blob/wrapper/mapper_bac.sh)
