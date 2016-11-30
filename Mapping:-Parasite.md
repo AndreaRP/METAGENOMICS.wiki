@@ -1,5 +1,5 @@
 ## Graph    
-<img src="https://github.com/AndreaRP/Project_img/blob/master/mapping_parasite.png" width="600">      
+<img src="https://github.com/AndreaRP/Project_img/blob/master/mapping_parasite.png" width="800">      
 
 ## Usage
 
