@@ -2,6 +2,8 @@
 The results are presented in html to make them easy to navigate and understand. To generate the html files you must run the [generate_results.sh](https://github.com/AndreaRP/METAGENOMICS/blob/TFM/generate_results.sh) script. This will generate all the utils (css, js, img...) and necessary html files.
 
 The report should be opened with an updated web browser.    
+## Graph          
+<img src="https://github.com/AndreaRP/Project_img/blob/master/results.png" width="600">        
 
 ## Usage
 
