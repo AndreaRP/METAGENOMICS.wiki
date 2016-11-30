@@ -3,7 +3,7 @@ The results are presented in html to make them easy to navigate and understand. 
 
 The report should be opened with an updated web browser.    
 ## Graph          
-<img src="https://github.com/AndreaRP/Project_img/blob/master/results.png" width="600">        
+<img src="https://github.com/AndreaRP/Project_img/blob/master/results.png" width="800">        
 
 ## Usage
 
