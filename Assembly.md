@@ -1,5 +1,5 @@
 ## Graph    
-<img src="https://github.com/AndreaRP/Project_img/blob/master/assembly.png" width="800">      
+<img src="https://github.com/AndreaRP/Project_img/blob/master/assembly_generic.png" width="800">      
 
 ## Usage
 
