@@ -98,91 +98,91 @@
 
 ### - REFERENCES/
 ####   - HUMAN_GENOME_REFERENCE/
-     - WG/
+#####     - WG/
        - bwt2/
-         - hg38.AnalysisSet.1.bt2
-         - ...
-	 - hg38.AnalysisSet.n.bt2
-         - hg38.AnalysisSet.rev.1.bt2
-	 - ...
-	 - hg38.AnalysisSet.rev.n.bt2    
+           - hg38.AnalysisSet.1.bt2
+           - ...
+	   - hg38.AnalysisSet.n.bt2
+           - hg38.AnalysisSet.rev.1.bt2
+	   - ...
+	   - hg38.AnalysisSet.rev.n.bt2    
 ####   - BACTERIA_GENOME_REFERENCE
      - BLAST/
        - blastn/
-	 - bacteria_blastn.nhr
-         - bacteria_blastn.nin
-	 - bacteria_blastn.nog
-	 - bacteria_blastn.nsd
-	 - bacteria_blastn.nsi
-	 - bacteria_blastn.nsq
+	   - bacteria_blastn.nhr
+           - bacteria_blastn.nin
+	   - bacteria_blastn.nog
+	   - bacteria_blastn.nsd
+	   - bacteria_blastn.nsi
+	   - bacteria_blastn.nsq
      - 16S/
 	- bwt2/
-	  - 16S.1.bt2
-	  - ...
-	  - 16S.n.bt2
-	  - 16S.rev.1.bt2
-	  - ...
-	  - 16S.rev.n.bt2
+	    - 16S.1.bt2
+	    - ...
+	    - 16S.n.bt2
+	    - 16S.rev.1.bt2
+	    - ...
+	    - 16S.rev.n.bt2
      - WG/
 	- genome_length.txt
 	- bwt2/
-	  - WG.1.bt2
-	  - ...
-	  - WG.n.bt2
-	  - WG.rev.1.bt2
-	  - ...
-	  - WG.rev.n.bt2
+	    - WG.1.bt2
+	    - ...
+	    - WG.n.bt2
+	    - WG.rev.1.bt2
+	    - ...
+	    - WG.rev.n.bt2
 ####   - VIRUS_GENOME_REFERENCE/
      - BLAST/
 	- blastx/
-	  - VIRUS_blastx.phr
-	  - VIRUS_blastx.pin
-	  - VIRUS_blastx.pog
-	  - VIRUS_blastx.psd
-	  - VIRUS_blastx.psi
-	  - VIRUS_blastx.psq
+	    - VIRUS_blastx.phr
+	    - VIRUS_blastx.pin
+	    - VIRUS_blastx.pog
+	    - VIRUS_blastx.psd
+	    - VIRUS_blastx.psi
+	    - VIRUS_blastx.psq
 	- blastn/
-	  - VIRUS_blastn.nhr
-	  - VIRUS_blastn.nin
-	  - VIRUS_blastn.nog
-	  - VIRUS_blastn.nsd
-	  - VIRUS_blastn.nsi
-	  - VIRUS_blastn.nsq
+	    - VIRUS_blastn.nhr
+	    - VIRUS_blastn.nin
+	    - VIRUS_blastn.nog
+	    - VIRUS_blastn.nsd
+	    - VIRUS_blastn.nsi
+	    - VIRUS_blastn.nsq
      - WG/
 	- genome_length.txt
         - bwt2/
-	  - virus_all.1.bt2
-	  - ...
-	  - virus_all.n.bt2
-	  - virus_all.rev.1.bt2
-	  - ...
-	  - virus_all.rev.n.bt2
+	    - virus_all.1.bt2
+	    - ...
+	    - virus_all.n.bt2
+	    - virus_all.rev.1.bt2
+	    - ...
+	    - virus_all.rev.n.bt2
 ####   - FUNGI_GENOME_REFERENCE
      - BLAST/
        - blastn/
-	  - FUNGI_blastn.nhr
-	  - FUNGI_blastn.nin
-	  - FUNGI_blastn.nog
-	  - FUNGI_blastn.nsd
-	  - FUNGI_blastn.nsi
-	  - FUNGI_blastn.nsq
+	    - FUNGI_blastn.nhr
+	    - FUNGI_blastn.nin
+	    - FUNGI_blastn.nog
+	    - FUNGI_blastn.nsd
+	    - FUNGI_blastn.nsi
+	    - FUNGI_blastn.nsq
      - ITS/
-       - bwt2/
-	  - ITS_all.1.bt2
-	  - ...
-	  - ITS_all.n.bt2
-	  - ITS_all.rev.1.bt2
-	  - ...
-	  - ITS_all.rev.n.bt2
+        - bwt2/
+	    - ITS_all.1.bt2
+	    - ...
+	    - ITS_all.n.bt2
+	    - ITS_all.rev.1.bt2
+	    - ...
+	    - ITS_all.rev.n.bt2
      - WG/
 	- genome_length.txt
 	- bwt2/
-	  - fungi_all.1.bt2
-	  - ...
-	  - fungi_all.n.bt2
-	  - fungi_all.rev.1.bt2
-	  - ...
-	  - fungi_all.rev.n.bt2
+	    - fungi_all.1.bt2
+	    - ...
+	    - fungi_all.n.bt2
+	    - fungi_all.rev.1.bt2
+	    - ...
+	    - fungi_all.rev.n.bt2
 ####   - INVERTEBRATE_GENOME_REFERENCE/
      - BLAST/
         - blastn/
