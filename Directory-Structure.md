@@ -1,4 +1,4 @@
-### - ANALYSIS/
+****### - ANALYSIS/
 ####   - 00-reads/
      - sampleName1_*_R1_*._fastq.gz
      - sampleName1_*_R2_*._fastq.gz
@@ -98,8 +98,12 @@
 
 ### - REFERENCES/
 ####   - HUMAN_GENOME_REFERENCE/
-     - WG/
+     - **WG/**
         - bwt2/
+            - hg38.AnalysisSet.1.bt2  
+            - hg38.AnalysisSet.1.bt2  
+            - hg38.AnalysisSet.1.bt2  
+            - hg38.AnalysisSet.1.bt2  
             - hg38.AnalysisSet.1.bt2  
             - ...  
 	    - hg38.AnalysisSet.n.bt2  
