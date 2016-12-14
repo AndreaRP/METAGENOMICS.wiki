@@ -127,21 +127,21 @@
      - WG/
        - genome_length.txt
        - bwt2/
-           - bacteria_blastn.nhr
-           - bacteria_blastn.nin
-           - bacteria_blastn.nog
-           - bacteria_blastn.nsd
-           - bacteria_blastn.nsi
-           - bacteria_blastn.nsq   
+           - WG.1.bt2
+           - ...
+           - WG.n.bt2
+           - WG.rev.1.bt2
+           - ...
+           - WG.rev.n.bt2   
 ####   - VIRUS_GENOME_REFERENCE/
-     - BLAST/
-	- blastx/
-	    - VIRUS_blastx.phr
-	    - VIRUS_blastx.pin
-	    - VIRUS_blastx.pog
-	    - VIRUS_blastx.psd
-	    - VIRUS_blastx.psi
-	    - VIRUS_blastx.psq
+       - BLAST/
+	  - blastx/
+	      - VIRUS_blastx.phr
+	      - VIRUS_blastx.pin
+	      - VIRUS_blastx.pog
+	      - VIRUS_blastx.psd
+	      - VIRUS_blastx.psi
+	      - VIRUS_blastx.psq
 	- blastn/
 	    - VIRUS_blastn.nhr
 	    - VIRUS_blastn.nin
