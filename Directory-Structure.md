@@ -161,29 +161,29 @@
 ####   - FUNGI_GENOME_REFERENCE
      - BLAST/
        - blastn/
-	    - FUNGI_blastn.nhr
-	    - FUNGI_blastn.nin
-	    - FUNGI_blastn.nog
-	    - FUNGI_blastn.nsd
-	    - FUNGI_blastn.nsi
-	    - FUNGI_blastn.nsq
+           - FUNGI_blastn.nhr
+           - FUNGI_blastn.nin
+           - FUNGI_blastn.nog
+           - FUNGI_blastn.nsd
+           - FUNGI_blastn.nsi
+           - FUNGI_blastn.nsq    
      - ITS/
-        - bwt2/
-	    - ITS_all.1.bt2
-	    - ...
-	    - ITS_all.n.bt2
-	    - ITS_all.rev.1.bt2
-	    - ...
-	    - ITS_all.rev.n.bt2
+       - bwt2/
+           - ITS_all.1.bt2
+           - ...
+           - ITS_all.n.bt2
+           - ITS_all.rev.1.bt2
+           - ...
+           - ITS_all.rev.n.bt2 
      - WG/
-	- genome_length.txt
-	- bwt2/
-	    - fungi_all.1.bt2
-	    - ...
-	    - fungi_all.n.bt2
-	    - fungi_all.rev.1.bt2
-	    - ...
-	    - fungi_all.rev.n.bt2
+       - genome_length.txt
+       - bwt2/
+           - fungi_all.1.bt2
+           - ...
+           - fungi_all.n.bt2
+           - fungi_all.rev.1.bt2
+           - ...
+           - fungi_all.rev.n.bt2  
 ####   - INVERTEBRATE_GENOME_REFERENCE/
      - BLAST/
         - blastn/
