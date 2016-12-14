@@ -6,9 +6,9 @@
      - sampleNameN_*_R1_*._fastq.gz
      - sampleNameN_*_R2_*._fastq.gz
 ####   - 01-fastqc
-      - sampleName1
+#####      - sampleName1
       - ...
-      - sampleNameN
+#####      - sampleNameN
 ####    - 02-preprocessing
       - sampleName1
       - ...
