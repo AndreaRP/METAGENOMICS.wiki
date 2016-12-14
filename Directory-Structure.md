@@ -1,6 +1,6 @@
 ### - ANALYSIS
 ####   - 00-reads
-     - _sampleName1__\*\_R1\_\*._fastq.gz_
+     - _sampleName1__*_R1__*._fastq.gz_
      - _sampleName1__\*\_R2\_\*._fastq.gz_
      - ...
      - _sampleNameN__\*\_R1\_\*._fastq.gz_
