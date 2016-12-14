@@ -98,7 +98,7 @@
 
 ### - REFERENCES/
 ####   - HUMAN_GENOME_REFERENCE/
-#####     - WG/
+     - WG/
        - bwt2/
            - hg38.AnalysisSet.1.bt2
            - ...
