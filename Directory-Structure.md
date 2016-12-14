@@ -134,30 +134,30 @@
            - ...
            - WG.rev.n.bt2   
 ####   - VIRUS_GENOME_REFERENCE/
-       - BLAST/
-	  - blastx/
-	      - VIRUS_blastx.phr
-	      - VIRUS_blastx.pin
-	      - VIRUS_blastx.pog
-	      - VIRUS_blastx.psd
-	      - VIRUS_blastx.psi
-	      - VIRUS_blastx.psq
-	- blastn/
-	    - VIRUS_blastn.nhr
-	    - VIRUS_blastn.nin
-	    - VIRUS_blastn.nog
-	    - VIRUS_blastn.nsd
-	    - VIRUS_blastn.nsi
-	    - VIRUS_blastn.nsq
+     - BLAST/
+       - blastn/
+           - VIRUS_blastn.nhr
+           - VIRUS_blastn.nin
+           - VIRUS_blastn.nog
+           - VIRUS_blastn.nsd
+           - VIRUS_blastn.nsi
+           - VIRUS_blastn.nsq   
+       - blastx/
+           - VIRUS_blastx.phr
+           - VIRUS_blastx.pin
+           - VIRUS_blastx.pog
+           - VIRUS_blastx.psd
+           - VIRUS_blastx.psi
+           - VIRUS_blastx.psq  
      - WG/
-	- genome_length.txt
-        - bwt2/
-	    - virus_all.1.bt2
-	    - ...
-	    - virus_all.n.bt2
-	    - virus_all.rev.1.bt2
-	    - ...
-	    - virus_all.rev.n.bt2
+       - genome_length.txt
+       - bwt2/
+           - virus_all.1.bt2
+           - ...
+           - virus_all.n.bt2
+           - virus_all.rev.1.bt2
+           - ...
+           - virus_all.rev.n.bt2  
 ####   - FUNGI_GENOME_REFERENCE
      - BLAST/
        - blastn/
