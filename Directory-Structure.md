@@ -101,15 +101,12 @@
      - **WG/**
         - bwt2/
             - hg38.AnalysisSet.1.bt2  
-            - hg38.AnalysisSet.1.bt2  
-            - hg38.AnalysisSet.1.bt2  
-            - hg38.AnalysisSet.1.bt2  
-            - hg38.AnalysisSet.1.bt2  
             - ...  
-	    - hg38.AnalysisSet.n.bt2  
-            - hg38.AnalysisSet.rev.1.bt2  
-	    - ...  
-	    - hg38.AnalysisSet.rev.n.bt2      
+            - hg38.AnalysisSet.n.bt2  
+            - hg38.AnalysisSet.rev.1.bt2 
+            - ...   
+            - hg38.AnalysisSet.rev.n.bt2  
+     
 ####   - BACTERIA_GENOME_REFERENCE
      - BLAST/
        - blastn/
