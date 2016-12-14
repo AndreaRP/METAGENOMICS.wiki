@@ -1,12 +1,12 @@
 Here we detail the directory structure with which pikaVir works:
 - [References](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--references)      
 Databases the workflow will use to run the analysis. You can consult a detailed guide to generate them in the [[References]] section in this wiki. Each organism database needs to be specified in the configuration file as follows:  
-          - [**Human**](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--human_genome_reference)   -> _hostDB_
-          - **Virus** -> [_virDB_](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--virus_genome_reference)  
-          - **Bacteria** -> [_bacDB_](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--bacteria_genome_reference)   
-          - **Fungi** -> [_fungiDB_](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--fungi_genome_reference)           
-          - **Protozoa** -> [_protozoaDB_](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--protozoa_genome_reference)  
-          - **Invertebrate** -> [_invertebrateDB_](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--invertebrate_genome_reference)  
+          - [**Human**](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--human_genome_reference)   -> _hostDB_              
+          - [**Virus**](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--virus_genome_reference) -> _virDB_  
+          - [**Bacteria**](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--bacteria_genome_reference) -> _bacDB_   
+          - [**Fungi**](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--fungi_genome_reference) -> _fungiDB_              
+          - [**Protozoa**](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--protozoa_genome_reference) -> _protozoaDB_       
+          - [**Invertebrate**](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--invertebrate_genome_reference) -> _invertebrateDB_  
 
 - [Analysis] (https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--analysisdir)              
 All the files of the analysis will be saved inside this folder. It needs to be specified in the configuration file as *_analysisDir_*.          
