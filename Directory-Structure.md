@@ -1,4 +1,17 @@
-pikaVir will run an analysis using the [references](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--02-preprocessing)
+Here we detail the directory structure with which pikaVir works:
+- [References](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--references)      
+Databases the workflow will use to run the analysis. You can consult a detailed guide to generate them in the [[References]] section in this wiki. Each organism database needs to be specified in the configuration file as follows:  
+          - Human -> hostDB  
+          - Virus -> virDB  
+          - Bacteria -> bacDB  
+          - Fungi -> fungiDB  
+          - Protozoa -> protozoaDB  
+          - Invertebrate -> invertebrateDB  
+
+- [Analysis] ()              
+All the files of the analysis will be saved inside this folder. It needs to be specified in the configuration file as analysisDir.          
+- [Results] ()           
+This directory will contain the results in html format. It needs to be specified in the configuration file as resultsDir.       
 
 
 ### - analysisDir/
