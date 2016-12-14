@@ -33,62 +33,62 @@
           - contigs/
           - coverage/
           - reads/
-####    - 06-virus
-      - sampleName1
-        - blast
-        - contigs
-        - coverage
-        - reads
+####    - 06-virus/
+      - sampleName1/
+        - blast/
+        - contigs/
+        - coverage/
+        - reads/
       - ...
-      - sampleNameN
-        - blast
-        - contigs
-        - coverage
-        - reads
-####    - 07-fungi
-      - sampleName1
-        - blast
-        - contigs
-        - coverage
-        - reads
+      - sampleNameN/
+        - blast/
+        - contigs/
+        - coverage/
+        - reads/
+####    - 07-fungi/
+      - sampleName1/
+        - blast/
+        - contigs/
+        - coverage/
+        - reads/
       - ...
-      - sampleNameN
-        - blast
-        - contigs
-        - coverage
-        - reads
-####    - 08-protozoa
-      - sampleName1
-        - blast
-        - contigs
-        - coverage
-        - reads
+      - sampleNameN/
+        - blast/
+        - contigs/
+        - coverage/
+        - reads/
+####    - 08-protozoa/
+      - sampleName1/
+        - blast/
+        - contigs/
+        - coverage/
+        - reads/
       - ...
-      - sampleNameN
-        - blast
-        - contigs
-        - coverage
-        - reads
-####    - 09-invertebrate
-      - sampleName1
-        - blast
-        - contigs
-        - coverage
-        - reads
+      - sampleNameN/
+        - blast/
+        - contigs/
+        - coverage/
+        - reads/
+####    - 09-invertebrate/
+      - sampleName1/
+        - blast/
+        - contigs/
+        - coverage/
+        - reads/
       - ...
-      - sampleNameN
-        - blast
-        - contigs
-        - coverage
-        - reads
-####    - 99-stats
-      - sampleName1
+      - sampleNameN/
+        - blast/
+        - contigs/
+        - coverage/
+        - reads/
+####    - 99-stats/
+      - sampleName1/
         - sampleName1_prePro_R1_fastqc
         - sampleName1_prePro_R2_fastqc
         - sampleName1_trimmed_R1_fastqc
         - sampleName1_trimmed_R2_fastqc
       - ...
-      - sampleNameN
+      - sampleNameN/
         - sampleNameN_prePro_R1_fastqc
         - sampleNameN_prePro_R2_fastqc
         - sampleNameN_trimmed_R1_fastqc
@@ -96,13 +96,11 @@
 
 
 
-
-
 ### - REFERENCES
-#### - HUMAN_GENOME_REFERENCE
-   - WG
-     - bwt2
-       - _hg38.AnalysisSet_    
+####   - HUMAN_GENOME_REFERENCE
+     - WG
+       - bwt2
+         - _hg38.AnalysisSet_    
  - BACTERIA_GENOME_REFERENCE
    - BLAST
       - blastn
