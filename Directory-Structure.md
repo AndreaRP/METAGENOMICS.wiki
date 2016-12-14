@@ -1,4 +1,4 @@
-****### - ANALYSIS/
+### - ANALYSIS/
 ####   - 00-reads/
      - sampleName1_*_R1_*._fastq.gz
      - sampleName1_*_R2_*._fastq.gz
