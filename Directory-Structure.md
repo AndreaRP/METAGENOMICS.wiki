@@ -1,10 +1,10 @@
 ### - ANALYSIS
 ####   - 00-reads
      - sampleName1_*_R1_*._fastq.gz
-     - _sampleName1__\*\_R2\_\*._fastq.gz_
+     - sampleName1_*_R2_*._fastq.gz
      - ...
-     - _sampleNameN__\*\_R1\_\*._fastq.gz_
-     - _sampleNameN__\*\_R2\_\*._fastq.gz_
+     - sampleNameN_*_R1_*._fastq.gz
+     - sampleNameN_*_R2_*._fastq.gz
 ####   - 01-fastqc
       - sampleName1
       - ...
@@ -83,23 +83,23 @@
         - reads
 ####    - 99-stats
       - sampleName1
-        - sampleName1\_prePro\_R1\_fastqc
-        - sampleName1\_prePro\_R2\_fastqc
-        - sampleName1\_trimmed\_R1\_fastqc
-        - sampleName1\_trimmed\_R2\_fastqc
+        - sampleName1_prePro_R1_fastqc
+        - sampleName1_prePro_R2_fastqc
+        - sampleName1_trimmed_R1_fastqc
+        - sampleName1_trimmed_R2_fastqc
       - ...
       - sampleNameN
-        - sampleNameN\_prePro\_R1\_fastqc
-        - sampleNameN\_prePro\_R2\_fastqc
-        - sampleNameN\_trimmed\_R1\_fastqc
-        - sampleNameN\_trimmed\_R2\_fastqc
+        - sampleNameN_prePro_R1_fastqc
+        - sampleNameN_prePro_R2_fastqc
+        - sampleNameN_trimmed_R1_fastqc
+        - sampleNameN_trimmed_R2_fastqc
 
 
 
 
 
-- REFERENCES
- - HUMAN_GENOME_REFERENCE
+### - REFERENCES
+#### - HUMAN_GENOME_REFERENCE
    - WG
      - bwt2
        - _hg38.AnalysisSet_    
