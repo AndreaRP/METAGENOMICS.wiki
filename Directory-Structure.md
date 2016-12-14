@@ -98,7 +98,7 @@
 
 ### - REFERENCES/
 ####   - HUMAN_GENOME_REFERENCE/
-     - **WG/**
+     - WG/
         - bwt2/
             - hg38.AnalysisSet.1.bt2  
             - ...  
@@ -110,12 +110,12 @@
 ####   - BACTERIA_GENOME_REFERENCE
      - BLAST/
        - blastn/
-	   - bacteria_blastn.nhr
+           - bacteria_blastn.nhr
            - bacteria_blastn.nin
-	   - bacteria_blastn.nog
-	   - bacteria_blastn.nsd
-	   - bacteria_blastn.nsi
-	   - bacteria_blastn.nsq
+           - bacteria_blastn.nog
+           - bacteria_blastn.nsd
+           - bacteria_blastn.nsi
+           - bacteria_blastn.nsq
      - 16S/
 	- bwt2/
 	    - 16S.1.bt2
