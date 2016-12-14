@@ -4,8 +4,8 @@ Before starting the analysis you must create a [configuration file](https://gith
 Full path to the directory where the whole analysis will take place. It is optional and not used in the workflow, but it can make the config file cleaner.        
 ### analysisDir="/absolute/path/to/your/analysis/directory/"       
 Full path to your analysis directory. The analysis directory must contain a directory named 00-reads with all the raw reads you want to analyse. The raw reads can be gzipped or not, but must be paired end and with a file name with the following structure:
-<notextile>sampleName1_*_R1_*.fastq.gz</notextile>
-__
+_<notextile>sampleName1_*_R1_*.fastq.gz</notextile>_
+
 
 
 
