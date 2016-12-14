@@ -1,38 +1,38 @@
-### - ANALYSIS
-####   - 00-reads
+### - ANALYSIS/
+####   - 00-reads/
      - sampleName1_*_R1_*._fastq.gz
      - sampleName1_*_R2_*._fastq.gz
      - ...
      - sampleNameN_*_R1_*._fastq.gz
      - sampleNameN_*_R2_*._fastq.gz
-####   - 01-fastqc
-#####      - sampleName1
+####   - 01-fastqc/
+      - sampleName1/
       - ...
-#####      - sampleNameN
-####    - 02-preprocessing
-      - sampleName1
+      - sampleNameN/
+####    - 02-preprocessing/
+      - sampleName1/
       - ...
-      - sampleNameN
-####    - 03-preproQC
-      - sampleName1
+      - sampleNameN/
+####    - 03-preproQC/
+      - sampleName1/
       - ...
-      - sampleNameN
-####    - 04-noHost
-      - sampleName1
+      - sampleNameN/
+####    - 04-noHost/
+      - sampleName1/
       - ...
-      - sampleNameN
-####    - 05-bacteria
-      - sampleName1
-        - blast
-        - contigs
-        - coverage
-        - reads
+      - sampleNameN/
+####    - 05-bacteria/
+      - sampleName1/
+          - blast/
+          - contigs/
+          - coverage/
+          - reads/
       - ...
-      - sampleNameN
-        - blast
-        - contigs
-        - coverage
-        - reads
+      - sampleNameN/
+          - blast/
+          - contigs/
+          - coverage/
+          - reads/
 ####    - 06-virus
       - sampleName1
         - blast
