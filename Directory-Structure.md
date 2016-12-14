@@ -1,4 +1,7 @@
-### - ANALYSIS/
+pikaVir will run an analysis using the [references](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--02-preprocessing)
+
+
+### - analysisDir/
 ####   - 00-reads/
      - sampleName1_*_R1_*._fastq.gz
      - sampleName1_*_R2_*._fastq.gz
@@ -107,7 +110,7 @@
             - ...   
             - hg38.AnalysisSet.rev.n.bt2  
      
-####   - BACTERIA_GENOME_REFERENCE
+####   - BACTERIA_GENOME_REFERENCE/
      - BLAST/
        - blastn/
            - bacteria_blastn.nhr
@@ -158,7 +161,7 @@
            - virus_all.rev.1.bt2
            - ...
            - virus_all.rev.n.bt2  
-####   - FUNGI_GENOME_REFERENCE
+####   - FUNGI_GENOME_REFERENCE/
      - BLAST/
        - blastn/
            - FUNGI_blastn.nhr
