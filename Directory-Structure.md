@@ -115,7 +115,7 @@
            - bacteria_blastn.nog
            - bacteria_blastn.nsd
            - bacteria_blastn.nsi
-           - bacteria_blastn.nsq
+           - bacteria_blastn.nsq   
      - 16S/
 	- bwt2/
 	    - 16S.1.bt2
