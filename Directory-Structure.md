@@ -186,37 +186,37 @@
            - fungi_all.rev.n.bt2  
 ####   - INVERTEBRATE_GENOME_REFERENCE/
      - BLAST/
-        - blastn/
-	  - INVERTEBRATE_blastn.nhr
-	  - INVERTEBRATE_blastn.nin
-	  - INVERTEBRATE_blastn.nog
-	  - INVERTEBRATE_blastn.nsd
-	  - INVERTEBRATE_blastn.nsi
-	  - INVERTEBRATE_blastn.nsq
+       - blastn/
+           - INVERTEBRATE_blastn.nhr
+           - INVERTEBRATE_blastn.nin
+           - INVERTEBRATE_blastn.nog
+           - INVERTEBRATE_blastn.nsd
+           - INVERTEBRATE_blastn.nsi
+           - INVERTEBRATE_blastn.nsq   
      - WG/
-         - genome_length.txt
-         - bwt2/
-            - invertebrate_all.1.bt2
-            - ...
-            - invertebrate_all.n.bt2
-            - invertebrate_all.rev.1.bt2
-            - ...
-            - invertebrate_all.rev.n.bt2
+       - genome_length.txt
+       - bwt2/
+           - invertebrate_all.1.bt2
+           - ...
+           - invertebrate_all.n.bt2
+           - invertebrate_all.rev.1.bt2
+           - ...
+           - invertebrate_all.rev.n.bt2  
 ####   - PROTOZOA_GENOME_REFERENCE/
      - BLAST/
-         - blastn/
-            - PROTOZOA_blastn.nhr
-            - PROTOZOA_blastn.nin
-            - PROTOZOA_blastn.nog
-            - PROTOZOA_blastn.nsd
-            - PROTOZOA_blastn.nsi
-            - PROTOZOA_blastn.nsq
+       - blastn/
+           - PROTOZOA_blastn.nhr
+           - PROTOZOA_blastn.nin
+           - PROTOZOA_blastn.nog
+           - PROTOZOA_blastn.nsd
+           - PROTOZOA_blastn.nsi
+           - PROTOZOA_blastn.nsq   
      - WG/
-         - genome_length.txt
-         - bwt2/
-            - protozoa_all.1.bt2
-            - ...
-            - protozoa_all.n.bt2
-            - protozoa_all.rev.1.bt2
-            - ...
-            - protozoa_all.rev.n.bt2
+       - genome_length.txt
+       - bwt2/
+           - protozoa_all.1.bt2
+           - ...
+           - protozoa_all.n.bt2
+           - protozoa_all.rev.1.bt2
+           - ...
+           - protozoa_all.rev.n.bt2 
