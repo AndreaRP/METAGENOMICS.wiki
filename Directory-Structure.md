@@ -117,22 +117,22 @@
            - bacteria_blastn.nsi
            - bacteria_blastn.nsq   
      - 16S/
-	- bwt2/
-	    - 16S.1.bt2
-	    - ...
-	    - 16S.n.bt2
-	    - 16S.rev.1.bt2
-	    - ...
-	    - 16S.rev.n.bt2
+       - bwt2/
+           - 16S.1.bt2
+           - ...
+           - 16S.n.bt2
+           - 16S.rev.1.bt2
+           - ...
+           - 16S.rev.n.bt2 
      - WG/
-	- genome_length.txt
-	- bwt2/
-	    - WG.1.bt2
-	    - ...
-	    - WG.n.bt2
-	    - WG.rev.1.bt2
-	    - ...
-	    - WG.rev.n.bt2
+       - genome_length.txt
+       - bwt2/
+           - bacteria_blastn.nhr
+           - bacteria_blastn.nin
+           - bacteria_blastn.nog
+           - bacteria_blastn.nsd
+           - bacteria_blastn.nsi
+           - bacteria_blastn.nsq   
 ####   - VIRUS_GENOME_REFERENCE/
      - BLAST/
 	- blastx/
