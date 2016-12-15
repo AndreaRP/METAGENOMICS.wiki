@@ -18,10 +18,12 @@ Full path to the directory containg all the references for fungi. The directory 
 ### invertebrateDB="/absolute/path/to/your/invertebarte/reference/directory/"      
 Full path to the directory containg all the references for invertebrate. The directory must contain already processed databases for blast and bowtie mapping.   
 ### protozoaDB="/absolute/path/to/your/protozoa/reference/directory/"      
-Full path to the directory containg all the references for virus. The directory must contain already processed databases for blast and bowtie mapping.   
+Full path to the directory containg all the references for virus. The directory must contain already processed databases for blast and bowtie mapping.       
+### hostDB="/absolute/path/to/your/host/reference/directory/"      
+Full path to the directory containg all the references for the host. The directory must contain already processed databases for blast and bowtie mapping. 
 
 
-
+All the information to generate the references can be found [here||References]
 
 
 
