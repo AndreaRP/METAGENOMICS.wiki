@@ -9,7 +9,7 @@ Databases the workflow will use to run the analysis. You can consult a detailed 
           - [**Invertebrate**](https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--invertebrate_genome_reference) -> _invertebrateDB_         
 
 - [Analysis] (https://github.com/AndreaRP/METAGENOMICS/wiki/Directory-Structure#--analysisdir)              
-All the files of the analysis will be saved inside this folder. It needs to be specified in the configuration file as *_analysisDir_*.          
+All the files of the analysis will be saved inside this folder. It needs to be specified in the [configuration file](https://github.com/AndreaRP/METAGENOMICS/wiki/Configuration-file) as *_analysisDir_*.          
 - [Results] ()           
 This directory will contain the results in html format. It needs to be specified in the configuration file as *_resultsDir_*.       
 
