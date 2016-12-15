@@ -6,7 +6,7 @@ You will need a separate reference directory for each organism group you want to
 - [[Virus| References: Virus]]
 - [[Bacteria|References: Bacteria]]
 - [[Fungi|References: Fungi]]
-- [[Protozoa|]References: Protozoa]
+- [[Protozoa|]References: Protozoa]]
 - [[Invertebrate|References: Invertebrate]]
 
 
