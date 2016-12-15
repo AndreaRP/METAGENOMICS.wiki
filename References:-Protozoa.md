@@ -1,4 +1,4 @@
-#  Invertebrate
+#  Protozoa
 
 Create a directory named PROTOZOA_GENOME_REFERENCES/ and go inside it.
 
