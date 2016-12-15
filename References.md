@@ -3,10 +3,11 @@ Once you have all necessary [[Dependencies]], specially [NCBI_blast +] (https://
 We strongly advise you to get a look at the [[Directory Structure]] our pipeline uses before starting to create the [[References]].       
 You will need a separate reference directory for each organism group you want to analyse and a host reference so all the hos reads can be filtered out. Below are links to the wiki guide to generate all the databases.   
 - [[Host|References: Host]]
-- [[Virus| References: Virus]]
 - [[Bacteria|References: Bacteria]]
+- [[Virus| References: Virus]]
 - [[Fungi|References: Fungi]]
-- [[Protozoa|References: Protozoa]]
 - [[Invertebrate|References: Invertebrate]]
+- [[Protozoa|References: Protozoa]]
+
 
 
