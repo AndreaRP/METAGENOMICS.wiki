@@ -23,7 +23,7 @@ Full path to the directory containg all the references for virus. The directory 
 Full path to the directory containg all the references for the host. The directory must contain already processed databases for blast and bowtie mapping. 
 
 
-All the information to generate the references can be found [here||References]
+All the information to generate the references can be found [[here|References]]
 
 
 
