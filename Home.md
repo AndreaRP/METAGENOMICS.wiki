@@ -1,4 +1,4 @@
-# Welcome to METAGENOMICS
+# Welcome to pikaVIRUS
 This project includes scripts to run metagenomic analysis on a single or several samples.
 ## Workflow                
 
