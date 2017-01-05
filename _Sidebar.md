@@ -25,12 +25,6 @@
       - [[Quality|quality.html]]
       - [[Info|info.html]]
 - [[Directory Structure]]
-- [[What am I doing??]]
-  - [[NGS|Explain: NGS]]
-  - [[Quality control|Explain Quality control]]
-  - [[Mapping|Explain: Mapping]]
-  - [[Assembly|Explain: Assembly]]
-  - [[Coverage|Explain: Coverage]]
-  - [[BLAST|Explain: Blast]]
+
 
  
