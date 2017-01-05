@@ -12,5 +12,5 @@ You will need the following software:
 * [Trimmomatic (0.33)] (http://www.usadellab.org/cms/?page=trimmomatic)
 * [twoBitToFa] (https://genome.ucsc.edu/goldenpath/help/twoBit.html)
 
-All these dependencies must be included in your $PATH for the pipeline to work without code editing.
+All these dependencies must be included in your $PATH for the pipeline to work without editing the code.
 
